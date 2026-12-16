@@ -1,0 +1,6 @@
+Problem: Hospital unit nurses frequently need to trade 12-hour shifts (for example, a med-surg nurse needing to swap a Friday night 19:00-07:00 shift for a Sunday day shift), and coordinating who offered what and who needs coverage gets buried in long group text threads or lost on breakroom paper.
+Who: Registered nurses, unit charge nurses, and shift coordinators on hospital floors.
+Today: They post in multi-nurse SMS/WhatsApp group chats or scribble on a breakroom whiteboard/binder, then manually scroll back through dozens of messages to see which shifts are still open and who already matched.
+Alternatives: 1) Enterprise hospital scheduling portals (like Kronos/UKG or QGenda), which are slow to log into from personal devices, require formal manager approval just to float an informal swap, and don't produce a quick plain-text summary for unit chat; 2) Generic spreadsheets or notes apps, which lack structured offer-vs-request status tracking, date sorting, and one-command plain-text export.
+Why this wins: A zero-dependency, local-first Python CLI that stores shift-swap offers and requests in a single JSON file, lists open swaps sorted by date, and exports a clean plain-text summary ready to paste into a unit group chat or email to a charge nurse.
+VERDICT: BUILD
